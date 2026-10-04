@@ -9,9 +9,9 @@ Type a line, hear it back on this GPU (or CPU). Preset voices, design, clone, th
 [![Qwen3-TTS](https://img.shields.io/badge/Qwen3--TTS-1.7B-purple?logo=huggingface)](https://huggingface.co/collections/Qwen/qwen3-tts)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[18s reel](brag-output/brag.mp4) · [Install](#install) · [What it does](#what-it-does) · [API](#api)
+[Install](#install) · [What it does](#what-it-does) · [API](#api) · [mp4 with sound](https://github.com/sammy995/Local-TTS-Studio/blob/main/brag-output/brag.mp4)
 
-<img src="brag-output/brag.jpg" width="860" alt="Local TTS Studio analog desk: script well, Generate, GPU ready" />
+![Local TTS Studio: script well, Generate, GPU ready](brag-output/brag.gif)
 
 </div>
 
