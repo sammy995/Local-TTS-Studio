@@ -1,0 +1,5 @@
+Cloud TTS sends the script away. Local TTS Studio keeps it on an analog desk — generate on GPU or CPU, no API key.
+
+Play it in the room you wrote it.
+
+github.com/sammy995/TTS-opensource-app
